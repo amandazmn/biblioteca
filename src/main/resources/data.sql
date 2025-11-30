@@ -1,0 +1,18 @@
+INSERT INTO LIVROS (titulo, autor, ano, genero, disponivel) VALUES
+('Dom Casmurro', 'Machado de Assis', 1899, 'Romance', true),
+('O Pequeno Príncipe', 'Antoine de Saint-Exupéry', 1943, 'Infantil', true),
+('Código Limpo', 'Robert C. Martin', 2008, 'Tecnologia', true),
+('1984', 'George Orwell', 1949, 'Ficção Científica', true),
+('A Revolução dos Bichos', 'George Orwell', 1945, 'Ficção Científica', true),
+('O Senhor dos Anéis', 'J.R.R. Tolkien', 1954, 'Fantasia', true),
+('A Guerra dos Tronos', 'George R.R. Martin', 1996, 'Fantasia', true),
+('O Hobbit', 'J.R.R. Tolkien', 1937, 'Fantasia', true),
+('Cem Anos de Solidão', 'Gabriel García Márquez', 1967, 'Romance', true),
+('O Morro dos Ventos Uivantes', 'Emily Brontë', 1847, 'Romance', true),
+('Mobydick', 'Herman Melville', 1851, 'Romance', true),
+('O Grande Gatsby', 'F. Scott Fitzgerald', 1925, 'Romance', true),
+('Orgulho e Preconceito', 'Jane Austen', 1813, 'Romance', true),
+('A Divina Comédia', 'Dante Alighieri', 1320, 'Épico', true),
+('Frankenstein', 'Mary Shelley', 1818, 'Ficção Científica', true),
+('Drácula', 'Bram Stoker', 1897, 'Horror gótico', true),
+('O Alquimista', 'Paulo Coelho', 1988, 'Ficção', true);

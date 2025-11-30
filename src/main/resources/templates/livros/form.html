@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Livro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+    <a th:href="@{/livros}" class="btn btn-secondary mb-3">← Voltar</a>
+
+    <h2 th:text="${livro.id != null} ? 'Editar Livro' : 'Novo Livro'" class="mb-4"></h2>
+
+    <form th:object="${livro}" th:action="@{/livros}" method="post" class="card p-4 shadow-sm">
+
+        <input type="hidden" th:field="*{id}">
+
+        <div class="mb-3">
+            <label class="form-label">Título</label>
+            <input th:field="*{titulo}" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Autor</label>
+            <input th:field="*{autor}" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Ano</label>
+            <input th:field="*{ano}" type="number" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Gênero</label>
+            <input th:field="*{genero}" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Disponível</label>
+            <select th:field="*{disponivel}" class="form-select">
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+            </select>
+        </div>
+
+        <button class="btn btn-primary">Salvar</button>
+    </form>
+
+</div>
+
+</body>
+</html>
